@@ -67,7 +67,10 @@ module.exports = class Deprecation {
   }
 
   getFileNameFromCallSite(callsite) {
-    return callsite.fileName ?? callsite.getFileName();
+    if (callsite.fileName == null && typeof callsite.getFileName === "function") {
+      return callsite.getFileName();
+    }
+    return callsite.fileName;
   }
 
   getOriginName() {
