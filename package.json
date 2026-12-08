@@ -32,7 +32,7 @@
     "lumine"
   ],
   "dependencies": {
-    "@lumine-code/event-kit": "github:lumine-code/event-kit#fb22920bf0d2b8b8e48b9a6d528e198a1c643614"
+    "@lumine-code/event-kit": "github:lumine-code/event-kit#8971581083a0d3aaffb5e7443b1e353060bf37a6"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
